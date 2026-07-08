@@ -1,1 +1,13 @@
-https://github.com/deivsonvaladares74-wq/Deivigol/new/main?filename=package.json
+{
+  "name": "deivigol",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/bot.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.5.0",
+    "grammy": "^1.35.0",
+    "openai": "^4.103.0"
+  }
+}

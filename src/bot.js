@@ -1,14 +1,3 @@
-Boa, Corinthiano! O **package.json** tá criado! Agora o segundo arquivo:
-
-**Na barra de endereço do Chrome, digite:**
-
-```
-github.com/deivsonvaladares74-wq/Deivigol/new/main?filename=src/bot.js
-```
-
-Vai abrir uma tela nova. Cola esse código na caixa de texto:
-
-```javascript
 import "dotenv/config";
 import { Bot } from "grammy";
 import OpenAI from "openai";
@@ -52,6 +41,3 @@ bot.on("message:text", async (ctx) => {
 setInterval(() => chatHistories.clear(), 30 * 60 * 1000);
 console.log("DeiviGOL bot iniciado!");
 bot.start();
-```
-
-Rola pra baixo e toque em **"Commit changes"**. Me avisa quando fizer!
